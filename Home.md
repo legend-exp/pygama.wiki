@@ -2,3 +2,4 @@
 
 ## Contents:
 * [dsp](https://github.com/legend-exp/pygama/wiki/dsp)
+* [Tagging](https://github.com/legend-exp/pygama/wiki/Tagging)
